@@ -1,0 +1,17 @@
+# Папка з кешем Godot 4+
+.godot/
+
+# Папка з кешем для старіших версій (Godot 3)
+.import/
+
+# Автоматично згенеровані файли перекладів
+*.translation
+
+# Кеш для C# / Mono (якщо використовуєте)
+.mono/
+data_*/
+mono_crash.*.json
+
+# Системні файли Windows та macOS
+Thumbs.db
+.DS_Store
